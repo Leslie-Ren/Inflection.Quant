@@ -163,6 +163,19 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <article class="post-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">Heston Calibration: What Remains Unfitted and How to Stabilize the Parameters
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Why This Matters In the previous Heston article we priced forward starting and barrier options assuming the model parameters were already known. In practice they come from calibrating the model to vanilla option quotes. Calibration can look like a routine exercise, but getting a good fit involves several choices: the objective function to minimize, the optimizer to search with, and the safeguards that keep the search converging reliably. Yet a good fit is only the starting point. Before the parameters are used to price exotics, two further checks are worth making. The first is how closely the model matches the market: the misses show where the model should not be applied blindly. The second is how stable the parameters are. If small moves in the quotes shift them noticeably from one calibration to the next, exotic prices and hedges become unstable as well.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-10-30 00:00:00 +0000 UTC'>October 30, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to Heston Calibration: What Remains Unfitted and How to Stabilize the Parameters" href="https://leslie-ren.github.io/Inflection.Quant/articles/heston_calibration/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">Heston Model: What the Square Root Bought and What It Cost
     </h2>
   </header>
@@ -279,20 +292,6 @@ For a class of PDEs, the heat equation among them, we can. The idea is to stop v
   </div>
   <footer class="entry-footer"><span title='2026-05-19 00:00:00 +0000 UTC'>May 19, 2026</span></footer>
   <a class="entry-link" aria-label="post link to Quanto vs Compo Commodity Options: The Role of FX in Pricing and Risk" href="https://leslie-ren.github.io/Inflection.Quant/articles/quanto_and_compo/"></a>
-</article>
-
-<article class="post-entry"> 
-  <header class="entry-header">
-    <h2 class="entry-hint-parent">The Measure We Choose: How Numéraires Simplify Pricing
-    </h2>
-  </header>
-  <div class="entry-content">
-    <p>Why This Matters In the article on Girsanov’s Theorem, we studied how the real-world measure $\mathbb{P}$ and the risk-neutral measure $\mathbb{Q}$ relate, and showed that switching between them amounts to reweighting paths via the Girsanov exponential. Throughout, the risk-free bond was the numéraire: the asset against which all prices were expressed. But this is a convenient choice, not a fundamental one.
-Any strictly positive self-financing wealth process can serve as a numéraire, and each choice gives a different probability measure under which asset prices, expressed in units of that numéraire, become martingales. The price of a derivative is invariant; what changes is how the problem is represented. So instead of viewing pricing as a fixed-measure expectation problem, it is often more natural to think of it as choosing the numéraire that best matches the structure of the payoff.
-...</p>
-  </div>
-  <footer class="entry-footer"><span title='2026-05-12 00:00:00 +0000 UTC'>May 12, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to The Measure We Choose: How Numéraires Simplify Pricing" href="https://leslie-ren.github.io/Inflection.Quant/articles/change_of_numeraire/"></a>
 </article>
 <footer class="page-footer">
   <nav class="pagination">

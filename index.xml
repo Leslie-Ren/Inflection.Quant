@@ -6,8 +6,16 @@
     <description>Recent content on Inflection Quant</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Sep 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 30 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://leslie-ren.github.io/Inflection.Quant/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Heston Calibration: What Remains Unfitted and How to Stabilize the Parameters</title>
+      <link>https://leslie-ren.github.io/Inflection.Quant/articles/heston_calibration/</link>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://leslie-ren.github.io/Inflection.Quant/articles/heston_calibration/</guid>
+      <description>&lt;h2 id=&#34;why-this-matters&#34;&gt;Why This Matters&lt;/h2&gt;
+&lt;p&gt;In the previous &lt;a href=&#34;https://leslie-ren.github.io/Inflection.Quant/articles/heston/&#34;&gt;Heston article&lt;/a&gt; we priced forward starting and barrier options assuming the model parameters were already known. In practice they come from calibrating the model to vanilla option quotes. Calibration can look like a routine exercise, but getting a good fit involves several choices: the objective function to minimize, the optimizer to search with, and the safeguards that keep the search converging reliably. Yet a good fit is only the starting point. Before the parameters are used to price exotics, two further checks are worth making. The first is how closely the model matches the market: the misses show where the model should not be applied blindly. The second is how stable the parameters are. If small moves in the quotes shift them noticeably from one calibration to the next, exotic prices and hedges become unstable as well.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Heston Model: What the Square Root Bought and What It Cost</title>
       <link>https://leslie-ren.github.io/Inflection.Quant/articles/heston/</link>
