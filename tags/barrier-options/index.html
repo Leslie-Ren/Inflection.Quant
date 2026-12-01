@@ -132,6 +132,11 @@ document.addEventListener("DOMContentLoaded", function() {
                 </a>
             </li>
             <li>
+                <a href="https://leslie-ren.github.io/Inflection.Quant/series/" title="Series">
+                    <span>Series</span>
+                </a>
+            </li>
+            <li>
                 <a href="https://leslie-ren.github.io/Inflection.Quant/search/" title="Search (Alt &#43; /)" accesskey=/>
                     <span>Search</span>
                 </a>
@@ -171,6 +176,45 @@ Suppose I price a barrier by Monte Carlo. At each step the spot sits at some lev
   </div>
   <footer class="entry-footer"><span title='2026-07-23 00:00:00 +0000 UTC'>July 23, 2026</span></footer>
   <a class="entry-link" aria-label="post link to Local Volatility: From the Implied Vol Surface to Risk-Neutral Dynamics" href="https://leslie-ren.github.io/Inflection.Quant/articles/local_vol/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Finite Difference Methods: Marching Forward or Solving Together
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Why This Matters A derivative price can be computed two equivalent ways: as a risk-neutral expectation, or as the solution of a PDE. This is the Feynman-Kac result, which I explored in the earlier article. Monte Carlo is the natural way to handle the expectation, and the previous article worked through techniques for making it more efficient. Here I want to look at the other side, where the price is the solution of a PDE and we solve it on a grid.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-06-09 00:00:00 +0000 UTC'>June 9, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to Finite Difference Methods: Marching Forward or Solving Together" href="https://leslie-ren.github.io/Inflection.Quant/articles/fdm/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">Monte Carlo Variance Reduction: What We Average, and How We Sample
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Why This Matters In the article on the Feynman-Kac theorem, we saw that the price of a derivative can be expressed equivalently as the solution to a deterministic PDE or as the expectation of a discounted payoff under the risk-neutral measure. This gives us two complementary numerical approaches to pricing. For low-dimensional problems with smooth payoffs, finite difference methods on the PDE side are efficient and accurate. For high-dimensional problems, path-dependent payoffs, or models where the PDE is hard to derive, Monte Carlo (MC) on the expectation side becomes the natural choice.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-06-02 00:00:00 +0000 UTC'>June 2, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to Monte Carlo Variance Reduction: What We Average, and How We Sample" href="https://leslie-ren.github.io/Inflection.Quant/articles/mc_variance_reduction/"></a>
+</article>
+
+<article class="post-entry tag-entry"> 
+  <header class="entry-header">
+    <h2 class="entry-hint-parent">The Brownian Bridge: What Brownian Motion Looks Like When You Know the Endpoints
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>Why This Matters In my earlier article on Brownian motion, I worked through the forward view: a process starting at a known value, diffusing into an uncertain future. Sometimes we know more than just the starting point. We also know where the process ended up, and we want to characterize the path in between. The object that answers this is the Brownian bridge: a Brownian motion conditioned on its terminal value.
+...</p>
+  </div>
+  <footer class="entry-footer"><span title='2026-05-28 00:00:00 +0000 UTC'>May 28, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to The Brownian Bridge: What Brownian Motion Looks Like When You Know the Endpoints" href="https://leslie-ren.github.io/Inflection.Quant/articles/brownian_bridge/"></a>
 </article>
     </main>
     
