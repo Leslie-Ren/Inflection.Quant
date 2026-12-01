@@ -1,0 +1,57 @@
+# Series page data. Each item: name (short label) and page (path under content/).
+# Leave out "page" for upcoming pieces; they show an "Upcoming" tag.
+# Draft pages are not built, so they also show as Upcoming until published.
+series:
+  - name: Foundations
+    description: The mathematical and probabilistic tools behind pricing, built from intuition first.
+    items:
+      - { name: Brownian Motion, page: articles/understanding_brownian_motion.md }
+      - { name: Itô's Lemma }
+      - { name: Feynman–Kac, page: articles/feynman_kac.md }
+      - { name: Girsanov's Theorem, page: articles/girsanov.md }
+      - { name: Change of Numéraire, page: articles/change_of_numeraire.md }
+      - { name: Forward and Backward Kolmogorov PDEs, page: articles/forward_backward_pde.md }
+      - { name: Fourier Series and Transform, page: articles/fourier_transform.md }
+      - { name: Brownian Bridge, page: articles/brownian_bridge.md }
+
+  - name: Volatility Modelling
+    description: "From the implied surface to models with dynamics: what each model adds over the simpler one, and where it breaks."
+    items:
+      - { name: Implied Volatility Solver, page: articles/newton_vs_brent_vol_solver.md }
+      - { name: Implied Volatility Surface, page: articles/vol_surface_calibration.md }
+      - { name: SVI and SSVI }
+      - { name: Local Volatility, page: articles/local_vol.md }
+      - { name: Local Volatility for Commodities }
+      - { name: Heston Model, page: articles/heston.md }
+      - { name: Heston Calibration, page: articles/heston_calibration.md }
+      - { name: Local Stochastic Volatility }
+      - { name: LSV Calibration }
+      - { name: Bates Model }
+      - { name: SABR Model }
+
+  - name: Derivative Pricing
+    description: Specific products and how they are valued and hedged in practice.
+    items:
+      - { name: Static Replication, page: articles/vol_skewness_kurtosis.md }
+      - { name: Early Exercise of American Options, page: articles/american_vs_european_options.md }
+      - { name: Quanto and Compo Options, page: articles/quanto_and_compo.md }
+      - { name: Futures-Style Margined Options, page: articles/future_style_margining_options.md }
+      - { name: "American Options: Numerical Methods" }
+      - { name: "American Options: Analytical Approximations" }
+      - { name: Digital Options }
+      - { name: Barrier Options }
+      - { name: Calendar Spread Options }
+      - { name: Asian Options }
+      - { name: Variance Swaps }
+      - { name: Volatility Swaps }
+
+  - name: Numerical Methods
+    description: The techniques that turn models into results, with a focus on stability and accuracy.
+    items:
+      - { name: Implied Volatility Solver, page: articles/newton_vs_brent_vol_solver.md }
+      - { name: Finite Difference Methods, page: articles/fdm.md }
+      - { name: Monte Carlo Variance Reduction, page: articles/mc_variance_reduction.md }
+      - { name: Monte Carlo Greeks }
+      - { name: Heston Calibration, page: articles/heston_calibration.md }
+      - { name: LSV Calibration }
+      - { name: "American Options: Numerical Methods" }

@@ -3,7 +3,7 @@ title: "Finite Difference Methods: Marching Forward or Solving Together"
 date: 2026-06-09
 draft: false
 math: true
-tags: ["finite-difference", "pde", "black-scholes", "numerical-methods", "heat-equation"]
+tags: ["finite-difference", "pde", "black-scholes", "numerical-methods", "heat-equation", "barrier options"]
 ---
 
 ## Why This Matters

@@ -46,6 +46,11 @@ theme = "PaperMod"
   weight = 1
 
 [[menu.main]]
+  name = "Series"
+  url = "/series/"
+  weight = 5
+
+[[menu.main]]
   identifier = "search"
   name = "Search"
   url = "/search/"

@@ -3,7 +3,7 @@ title: "Monte Carlo Variance Reduction: What We Average, and How We Sample"
 date: 2026-06-02
 draft: false
 math: true
-tags: ["monte-carlo", "variance-reduction", "options", "numerical-methods"]
+tags: ["monte-carlo", "variance-reduction", "options", "numerical-methods", "barrier options"]
 ---
 
 ## Why This Matters

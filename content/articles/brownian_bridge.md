@@ -3,7 +3,7 @@ title: "The Brownian Bridge: What Brownian Motion Looks Like When You Know the E
 date: 2026-05-28
 draft: false
 math: true
-tags: ["Brownian Motion", "Brownian Bridge", "Conditional Expectation", "Survival Probability"]
+tags: ["Brownian Motion", "Brownian Bridge", "Conditional Expectation", "Survival Probability", "barrier options"]
 ---
 
 ## Why This Matters
