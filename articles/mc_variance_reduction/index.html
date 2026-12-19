@@ -87,7 +87,11 @@ document.addEventListener("DOMContentLoaded", function() {
   script.defer = true;
   document.body.appendChild(script);
 });
-</script><meta property="og:url" content="https://leslie-ren.github.io/Inflection.Quant/articles/mc_variance_reduction/">
+</script><style>
+   
+  .post-content h4 { font-size: 20px; }
+</style>
+<meta property="og:url" content="https://leslie-ren.github.io/Inflection.Quant/articles/mc_variance_reduction/">
   <meta property="og:site_name" content="Inflection Quant">
   <meta property="og:title" content="Monte Carlo Variance Reduction: What We Average, and How We Sample">
   <meta property="og:description" content="Why This Matters In the article on the Feynman-Kac theorem, we saw that the price of a derivative can be expressed equivalently as the solution to a deterministic PDE or as the expectation of a discounted payoff under the risk-neutral measure. This gives us two complementary numerical approaches to pricing. For low-dimensional problems with smooth payoffs, finite difference methods on the PDE side are efficient and accurate. For high-dimensional problems, path-dependent payoffs, or models where the PDE is hard to derive, Monte Carlo (MC) on the expectation side becomes the natural choice.">

@@ -87,7 +87,11 @@ document.addEventListener("DOMContentLoaded", function() {
   script.defer = true;
   document.body.appendChild(script);
 });
-</script><meta property="og:url" content="https://leslie-ren.github.io/Inflection.Quant/articles/fdm/">
+</script><style>
+   
+  .post-content h4 { font-size: 20px; }
+</style>
+<meta property="og:url" content="https://leslie-ren.github.io/Inflection.Quant/articles/fdm/">
   <meta property="og:site_name" content="Inflection Quant">
   <meta property="og:title" content="Finite Difference Methods: Marching Forward or Solving Together">
   <meta property="og:description" content="Why This Matters A derivative price can be computed two equivalent ways: as a risk-neutral expectation, or as the solution of a PDE. This is the Feynman-Kac result, which I explored in the earlier article. Monte Carlo is the natural way to handle the expectation, and the previous article worked through techniques for making it more efficient. Here I want to look at the other side, where the price is the solution of a PDE and we solve it on a grid.">
