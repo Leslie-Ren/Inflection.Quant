@@ -8,3 +8,8 @@
 {{- $search := (slice $fusejs $license_js $fastsearch ) | resources.Concat "assets/js/search.js" | fingerprint }}
 <script defer crossorigin="anonymous" src="{{ $search.RelPermalink }}" integrity="{{ $search.Data.Integrity }}"></script>
 {{- end -}}
+
+<style>
+  /* PaperMod sets h4 below body size; lift it between body (18px) and h3 (24px) */
+  .post-content h4 { font-size: 20px; }
+</style>

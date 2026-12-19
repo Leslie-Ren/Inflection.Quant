@@ -1,6 +1,6 @@
 # Series page data. Each item: name (short label) and page (path under content/).
-# Leave out "page" for upcoming pieces; they show an "Upcoming" tag.
-# Draft pages are not built, so they also show as Upcoming until published.
+# Leave out "page" for upcoming pieces; they show a "Planned" tag.
+# Draft pages are not built, so they also show as Planned until published.
 series:
   - name: Foundations
     description: The mathematical and probabilistic tools behind pricing, built from intuition first.
@@ -20,6 +20,7 @@ series:
       - { name: Implied Volatility Solver, page: articles/newton_vs_brent_vol_solver.md }
       - { name: Implied Volatility Surface, page: articles/vol_surface_calibration.md }
       - { name: SVI and SSVI }
+      - { name: CVI }
       - { name: Local Volatility, page: articles/local_vol.md }
       - { name: Local Volatility for Commodities }
       - { name: Heston Model, page: articles/heston.md }
@@ -28,6 +29,7 @@ series:
       - { name: LSV Calibration }
       - { name: Bates Model }
       - { name: SABR Model }
+      - { name: Rough Volatility }
 
   - name: Derivative Pricing
     description: Specific products and how they are valued and hedged in practice.

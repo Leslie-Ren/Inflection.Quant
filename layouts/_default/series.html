@@ -22,7 +22,7 @@
   <h1>{{ .Title }}</h1>
   {{ with .Description }}<div class="post-description">{{ . }}</div>{{ end }}
 </header>
-<div class="series-key"><span class="series-chip" style="background: var(--code-bg)">Published</span><span class="series-chip upcoming">Upcoming</span></div>
+<div class="series-key"><span class="series-chip" style="background: var(--code-bg)">Published</span><span class="series-chip upcoming">Planned</span></div>
 
 <div class="series-grid">
   {{ range site.Data.series.series }}
@@ -35,7 +35,7 @@
       {{ range .items }}
       {{ $p := false }}
       {{ with .page }}{{ $p = site.GetPage . }}{{ end }}
-      {{ if $p }}<a class="series-chip" href="{{ $p.RelPermalink }}">{{ .name }}</a>{{ else }}<span class="series-chip upcoming" title="Upcoming">{{ .name }}</span>{{ end }}
+      {{ if $p }}<a class="series-chip" href="{{ $p.RelPermalink }}">{{ .name }}</a>{{ else }}<span class="series-chip upcoming" title="Planned">{{ .name }}</span>{{ end }}
       {{ end }}
     </div>
   </section>

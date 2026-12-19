@@ -29,6 +29,10 @@ theme = "PaperMod"
     minMatchCharLength = 0
     keys = ["title", "summary", "content", "tags"]
 
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 4
+
 [markup.goldmark.renderer]
   unsafe = true
 

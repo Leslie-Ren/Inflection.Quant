@@ -269,6 +269,8 @@ fit = least_squares(residuals, p0, args=(quotes,), bounds=(lower, upper),
                     method="trf", x_scale="jac")
 ```
 
+<span id="calibrated-parameters"></span>
+
 From the good start, $p = (0.0195, 2.4, 0.0332, 0.8, -0.7)$, it settles in 9 iterations, and from the bad one, $p = (0.04, 1.0, 0.04, 0.5, -0.5)$, also in 9. Both land on the same point:
 
 $$v_0 = 0.0211, \quad \kappa = 5.36, \quad \theta = 0.0366, \quad \xi = 0.784, \quad \rho = -0.780,$$
@@ -315,7 +317,7 @@ Which model parameters can we expect to be stable? A natural place to start is t
 - $\rho$: a steeper skew across maturities points to a more negative $\rho$.
 
 <a id="why-kappa-xi-unstable"></a>
-### Why $\kappa$ and $\xi$ Are Unstable
+### Why κ and ξ Are Unstable {#why-kappa-xi-unstable}
 
 $\xi$ and $\kappa$ have no direct counterpart on the surface. They both act on how far the variance can move away from $\theta$, in opposite directions: $\xi$ lets the variance wander and $\kappa$ pulls it back. To see how well the market quotes determine them, we first need to know how option prices depend on these two parameters. As discussed in [what sets the forward smile]({{< ref "heston.md#forward-smile-curvature" >}}) in the previous article, we assume $\rho = 0$ as a simplification, so that, given the variance path, the price is a Black-Scholes price with the average variance over the option's life, $\bar V_T = \frac1T\int_0^T v_t\,dt$:
 
